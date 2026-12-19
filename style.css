@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eef2f7;
+    padding: 30px 15px;
+    color: #333;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+header {
+    background: #085074;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+section {
+    padding: 25px;
+    border-bottom: 1px solid #ddd;
+}
+
+h2 {
+    color: #085074;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #085074;
+}
+
+button {
+    background: #085074;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #085074;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    min-width: 650px;
+}
+
+th, td {
+    padding: 13px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+th {
+    background:#085074;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f5f8f6;
+}
+
+.delete-btn {
+    background: #dc3545;
+    padding: 7px 12px;
+}
+
+.delete-btn:hover {
+    background: #a71d2a;
+}
+
+.calculate-btn {
+    width: 100%;
+    margin-top: 10px;
+    font-weight: bold;
+    padding: 15px;
+    font-size: 17px;
+}
+
+.gpa-result {
+    margin-top: 20px;
+    padding: 20px;
+    background: #e8f5ed;
+    border-left: 5px solid#085074;
+    border-radius: 6px;
+    display: none;
+    line-height: 1.8;
+}
+
+.gpa-result h3 {
+    color: #085074;
+    margin-bottom: 10px;
+}
+
+.gpa-value {
+    font-size: 30px;
+    font-weight: bold;
+    color:#085074;
+}
+
+footer {
+    text-align: center;
+    background: #f5f5f5;
+    padding: 20px;
+    color: #666;
+}
+
+@media(max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    section {
+        padding: 18px;
+    }
+}
